@@ -91,7 +91,7 @@ export function Navbar({ activeTab, onSelectTab }: NavbarProps) {
       {/* Mobile Floating Bottom Navigation Dock (< 768px) */}
       <nav
         aria-label="Mobile navigation"
-        className={`fixed bottom-4 left-1/2 z-50 flex -translate-x-1/2 items-center gap-1 rounded-full border p-1.5 backdrop-blur-xl transition-colors duration-300 md:hidden ${
+        className={`fixed bottom-7 left-1/2 z-50 flex -translate-x-1/2 items-center gap-1 rounded-full border p-1.5 backdrop-blur-xl transition-colors duration-300 md:hidden ${
           isHero
             ? "border-white/40 bg-[#3B1A08]/35 shadow-[0_10px_30px_rgba(59,26,8,0.35)]"
             : "border-[#3B1A08]/15 bg-[#FFF9F2]/92 shadow-[0_10px_30px_rgba(59,26,8,0.16)]"
